@@ -1,0 +1,5 @@
+flow_duration,tot_fwd_pkts,tot_bwd_pkts,totlen_fwd_pkts,totlen_bwd_pkts,label
+1000,10,5,500,300,0
+1200,30,2,2000,100,1
+950,8,7,430,350,0
+3000,60,4,8000,500,1

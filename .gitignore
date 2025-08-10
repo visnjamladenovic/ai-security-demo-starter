@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# Data / models
+data/raw/
+data/processed/
+!data/sample/*
+models/*.joblib
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
